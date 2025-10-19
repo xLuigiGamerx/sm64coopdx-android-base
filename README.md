@@ -24,7 +24,7 @@ cd /c
 mkdir g
 cd g
 git clone --recursive https://github.com/xLuigiGamerx/sm64coopdx-android-base.git
-cd sm64ex-coop-android-base/app/jni/src
+cd sm64coopdx-android-base/app/jni/src
 ```
 
 **7.** Run this command to start compiling. This will take a long time:
@@ -139,3 +139,4 @@ ls -la app/build/outputs/apk/debug/app-debug.apk
 
 # Configuration
 If you want to customize the build with build options, you should make the native build with those options first (put them after the `make` command like on normal repos), then before performing the Android build, edit `app/jni/src/Android.mk` and enable the options you'd like.
+
